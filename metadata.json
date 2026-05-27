@@ -1,0 +1,6 @@
+{
+  "name": "P2P Messenger",
+  "description": "A fully serverless, peer-to-peer local WiFi messenger that supports automated client service discovery, persistent chat histories, and beautiful real-time hand-drawn sketches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
